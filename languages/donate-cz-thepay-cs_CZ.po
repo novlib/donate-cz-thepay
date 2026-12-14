@@ -1,0 +1,57 @@
+# Czech translation of Donate CZ – ThePay.
+msgid ""
+msgstr ""
+"Project-Id-Version: donate-cz-thepay\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "API password (demo)"
+msgstr "Heslo pro API (demo)"
+
+msgid "API password (live)"
+msgstr "Heslo pro API (ostré)"
+
+msgid "Donate CZ – ThePay needs the Donate CZ plugin, version 1.0.8 or newer. Install or update Donate CZ, otherwise the gateway does not work."
+msgstr ""
+
+msgid "From the ThePay demo administration (demo.admin.thepay.eu), under Implementation."
+msgstr "Z demo administrace ThePay (demo.admin.thepay.eu), v sekci Implementace."
+
+msgid "In the ThePay administration under Implementation."
+msgstr "V administraci ThePay v sekci Implementace."
+
+msgid "Merchant ID (demo)"
+msgstr "Merchant ID (demo)"
+
+msgid "Merchant ID (live)"
+msgstr "ID obchodníka (ostré)"
+
+msgid "Project ID (demo)"
+msgstr "ID projektu (demo)"
+
+msgid "Project ID (live)"
+msgstr "ID projektu (ostré)"
+
+msgid "The refund amount is not valid."
+msgstr "Částka k vrácení není platná."
+
+msgid "ThePay accepts API calls only from allowed IP addresses: add the IP address of your server in the ThePay administration under Implementation."
+msgstr "ThePay přijímá volání API jen z povolených IP adres: přidejte IP adresu svého serveru v administraci ThePay v sekci Implementace."
+
+msgid "ThePay can refund at most %s of this payment now. The payment method may not support automatic refunds: return the money in the ThePay administration."
+msgstr "ThePay teď u této platby může vrátit nejvýše %s. Platební metoda možná nepodporuje automatické vracení: vraťte peníze v administraci ThePay."
+
+msgid "ThePay could not be reached. Please try again later."
+msgstr "ThePay není dostupná. Zkuste to prosím později."
+
+msgid "ThePay is not configured for the mode of this donation."
+msgstr "ThePay není nastavená pro režim tohoto daru."
+
+msgid "ThePay refused the refund (%s)."
+msgstr "ThePay vrácení odmítla (%s)."
+
+msgid "Donate CZ – ThePay needs the Donate CZ plugin, version 1.0.8 or newer. Install or update Donate CZ, otherwise the gateway does not work."
+msgstr "Donate CZ – ThePay potřebuje plugin Donate CZ ve verzi 1.0.8 nebo novější. Nainstalujte nebo aktualizujte Donate CZ, jinak brána nefunguje."
